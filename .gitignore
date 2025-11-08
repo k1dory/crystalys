@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.out
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Security
+*.key
+*.pem
+*.crt
+*.p12
+credentials.json
+.env
+.env.local
+secrets/
+
+# Downloaded repos (installed by scripts)
+claude-code-unified-agents/
+
+# Config files with sensitive data
+config.local.json
+*.secret
+
+# Cache
+.cache/
+*.cache
